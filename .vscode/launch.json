@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch ButtonExample",
+      "request": "launch",
+      "mainClass": "ButtonExample",
+      "projectName": "advanced-java-practice",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "vmArgs": "--enable-preview"
+    }
+  ]
+}
